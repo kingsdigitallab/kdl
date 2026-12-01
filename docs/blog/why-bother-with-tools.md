@@ -7,6 +7,10 @@ authors:
     - John Bradley (King's College London)
     - Geoffrey Rockwell (University of Alberta)
 date: 2026-11-12 # PLACEHOLDER: confirm publication date
+feature:
+    image: /assets/images/blog/why-bother-banner.jpg
+    title: AI generated fish word cloud
+    description: Gemini-generated fish-shaped "word cloud" of the Bible on a parchment background
 ---
 
 _We are pleased to publish one of our [affiliates](https://kdl.kcl.ac.uk/about/team/)' blogpost originally presented at [The Digital](https://www.kcldigitalconference.com/) conference in June 2026 to give prominence to the topic of AI agents.
