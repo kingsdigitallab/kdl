@@ -7,7 +7,7 @@ alternateName: IRT
 slug: inscriptions-of-roman-tripolitania
 foundingDate: 2009-01-01
 dissolutionDate: 2021-12-31
-creativeWorkStatus: Post-project
+creativeWorkStatus: Maintained
 feature:
   image:
     /assets/images/projects/IRT--Ward-Perkins,1947 (Ward-Perkins Archive, BSR
@@ -26,7 +26,7 @@ funders:
 departments:
   - name: FAH Department of Classics
     slug: fah-department-of-classics
-  - name: King's College, London
+  - name: King's College London
     slug: kings-college-london
 members:
   - name: Arianna Ciula
@@ -50,6 +50,12 @@ members:
   - name: Tim Watts
     slug: tim-watts
     roleName: Reseearch Software Systems Administrator
+  - name: Charlotte Roueché
+    slug: charlotte-roueche
+    roleName: Principal investigator
+    inOrganisation:
+      name: FAH Department of Classics
+      slug: fah-department-of-classics
   - name: Hafed Walda
     slug: hafed-walda
     roleName: Researcher
@@ -99,8 +105,8 @@ urls:
   - name: Online exhibition
     url: https://ipervisions.digitalcollections.bsr.ac.uk/irt/
 sla:
-  start: null
-  end: null
+  start: 2017-07-01
+  end: 2027-08-07
 draft: false
 ---
 
