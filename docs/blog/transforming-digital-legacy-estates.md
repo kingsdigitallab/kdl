@@ -19,7 +19,7 @@ _Background note: Samatha Callaghan and Pamela Mellen are current KDL staff memb
 
 _We presented at [RSECon24](https://rsecon24.society-rse.org/), in Newcastle - our presentation was based on work KDL undertook since its formation and the work that UCL plans to do in near future – how to address our inherited digital legacy estates to ensure a sustainable future. We share an edited version of that presentation in this blogpost._
 
-We will share our working definition of the term ‘digital legacy estate’[^1], followed by some of the history and context of KDL and UCL Digital Humanities (DH). Our discussion will cover:
+We will share our working definition of the term ‘digital legacy estate’, followed by some of the history and context of KDL and UCL Digital Humanities (DH). Our discussion will cover:
 
 - The goals that motivate us to address our legacy estates and some of the challenges we've encountered when undertaking this work
 - Our past approaches and what we've learned, including examples drawn from our legacy estates and how we approached them
