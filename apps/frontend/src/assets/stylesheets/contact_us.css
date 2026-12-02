@@ -1,0 +1,41 @@
+.contact-us-cards {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.contact-us-card {
+	display: flex;
+	flex-direction: column;
+	background-color: #f6f7f9;
+	padding: 2rem;
+}
+
+.contact-us-card > * {
+	margin: 0;
+	padding: 0;
+}
+
+.contact-us-card > h3 {
+	margin: 0;
+	color: #0f3d6e;
+	font-size: 1.2rem;
+}
+
+.contact-us-card > .feature {
+	margin: 0;
+	padding: 0;
+	font-size: 1.2rem;
+	font-family: KingsBureauGrotThreeSeven;
+	display: flex;
+	width: 100%;
+	justify-content: flex-end;
+}
+
+.contact-us-card > .feature > a {
+	background-color: #0f3d6e;
+	border-radius: 999px;
+	color: white;
+	text-decoration: none;
+	padding: 0 2rem;
+}
