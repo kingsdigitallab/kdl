@@ -7,7 +7,7 @@ alternateName: Langscape
 slug: langscape
 foundingDate: 2004-10-01
 dissolutionDate: 2008-09-30
-creativeWorkStatus: Post-project
+creativeWorkStatus: Maintained
 feature:
   image: /assets/images/projects/Landscape--Photo by Manohar Reddy.jpg
   title: Photo by Manohar Reddy
@@ -24,7 +24,9 @@ funders:
 departments:
   - name: FAH Department of History
     slug: fah-department-of-history
-  - name: King's College, London
+  - name: FAH Department of Digital Humanities
+    slug: fah-department-of-digital-humanities
+  - name: King's College London
     slug: kings-college-london
 members:
   - name: Miguel Vieira
@@ -39,6 +41,12 @@ members:
   - name: Arianna Ciula
     slug: arianna-ciula
     roleName: Research Software Analyst
+  - name: Janet Nelson
+    slug: janet-nelson
+    roleName: Principal investigator
+    inOrganisation:
+      name: FAH Department of History
+      slug: fah-department-of-history
   - name: Paul Vetch
     slug: paul-vetch
     roleName: Researcher
@@ -118,8 +126,8 @@ members:
       name: FAH Department of Digital Humanities
       slug: fah-department-of-digital-humanities
 sla:
-  start: null
-  end: 2028-12-31
+  start: 2020-01-01
+  end: 2028-01-07
 urls:
   - name: Project URL
     url: http://www.langscape.org.uk/index.html

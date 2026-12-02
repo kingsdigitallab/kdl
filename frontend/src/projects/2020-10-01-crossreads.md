@@ -9,7 +9,7 @@ alternateName: null
 slug: crossreads
 foundingDate: 2020-10-01
 dissolutionDate: 2026-09-30
-creativeWorkStatus: Active
+creativeWorkStatus: Post-project
 feature:
   image: /assets/images/projects/CROSSREADS_IMG-20220523-WA0011.webp
   title: Crossreads Img 20220523 W A0011
@@ -47,6 +47,12 @@ members:
   - name: Tiffany Ong
     slug: tiffany-ong
     roleName: Research Software Designer
+  - name: Jonathan Prag
+    slug: jonathan-prag
+    roleName: Principal investigator
+    inOrganisation:
+      name: University of Oxford
+      slug: university-of-oxford
   - name: Paolo Mazzoleni
     slug: paolo-mazzoleni
     roleName: Researcher

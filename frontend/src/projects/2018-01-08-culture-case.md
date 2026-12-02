@@ -7,7 +7,7 @@ alternateName: null
 slug: culture-case
 foundingDate: 2018-01-08
 dissolutionDate: 2019-01-07
-creativeWorkStatus: Post-project
+creativeWorkStatus: Maintained
 feature:
   image: /assets/images/projects/CultureCase--Tomb in India.jpg
   title: Photo by Ibrahim Rifath
@@ -21,7 +21,7 @@ funders:
 departments:
   - name: FAH King's Culture
     slug: fah-kings-culture
-  - name: King's College, London
+  - name: King's College London
     slug: kings-college-london
 members:
   - name: Arianna Ciula
@@ -33,6 +33,24 @@ members:
   - name: Tiffany Ong
     slug: tiffany-ong
     roleName: Research Software Designer
+  - name: Dan Walker
+    slug: dan-walker
+    roleName: Principal investigator
+    inOrganisation:
+      name: King's Culture
+      slug: kings-culture
+  - name: Ruth Hogarth
+    slug: ruth-hogarth
+    roleName: Principal investigator
+    inOrganisation:
+      name: King's Culture
+      slug: kings-culture
+  - name: Elizabeth Sklar
+    slug: elizabeth-sklar
+    roleName: Principal investigator
+    inOrganisation:
+      name: Faculty of Natural, Mathematical & Engineering Sciences
+      slug: faculty-of-natural-mathematical-engineering-sciences
   - name: Anna Reading
     slug: anna-reading
     roleName: Co-Investigator
@@ -70,8 +88,8 @@ urls:
   - name: "Repository: https://github.com/kingsdigitallab/culturecase-django/"
     url: https://github.com/kingsdigitallab/culturecase-django/
 sla:
-  start: null
-  end: null
+  start: 2019-01-08
+  end: 2028-01-14
 draft: false
 ---
 

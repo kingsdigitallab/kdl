@@ -23,8 +23,14 @@ funders:
 departments:
   - name: FAH Department of Languages, Literatures and Cultures
     slug: fah-department-of-languages-literatures-and-cultures
-  - name: King's College, London
+  - name: French
+    slug: french
+  - name: King's College London
     slug: kings-college-london
+  - name: Cambridge University
+    slug: cambridge-university
+  - name: University College London
+    slug: university-college-london
 members:
   - name: Neil Jakeman
     slug: neil-jakeman
@@ -35,6 +41,12 @@ members:
   - name: Ginestra Ferraro
     slug: ginestra-ferraro
     roleName: Research Software Designer
+  - name: Simon Gaunt
+    slug: simon-gaunt
+    roleName: Principal investigator
+    inOrganisation:
+      name: FAH Department of Languages, Literatures and Cultures
+      slug: fah-department-of-languages-literatures-and-cultures
   - name: Jane Gilbert
     slug: jane-gilbert
     roleName: Co-Investigator
