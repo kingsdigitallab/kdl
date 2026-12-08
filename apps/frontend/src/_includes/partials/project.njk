@@ -1,13 +1,14 @@
 {%- if showTitle %}
-	<h
-		{%- if level -%}
-			{{- level -}}
-		{% else %}
-			2
-		{%- endif -%}
-	>
-		{{- project.data.title | safe -}}
-	</h>
+	{%- if level -%}
+		{% set tag = ["h", level] | join %}
+		<{{tag }}>
+		  {{- project.data.title | safe -}}
+    </{{tag }}>
+	{% else %}
+		<h2>
+			{{- project.data.title | safe -}}
+		</h2>
+	{%- endif -%}
 {%- endif -%}
 
 {% if project.data.departments.length > 0 %}
