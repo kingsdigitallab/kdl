@@ -50,16 +50,14 @@ export const projectsConvertToYamlResolver = async ({
     filename: `${datePrefix}${slug}.md`
   })
 
-  const spaceStatus = spaces.find((space) => space.id === project.space.id)?.name?.trim()
-
   const sla = getSLADates({ data: project })
 
-  // NOTE: this could break the statuses if the name for 'post-project' space changes
-  const creativeWorkStatus = sla.start
-    ? 'Maintained'
-    : spaceStatus?.toLowerCase() === 'post-project'
-      ? spaceStatus
-      : 'Active'
+  const creativeWorkStatus = getProjectStatus({
+    existing: existing.metadata,
+    project,
+    sla: sla.start,
+    spaces
+  })
 
   // Mark as draft if the length of the content is less tha 20 chars
 
@@ -156,6 +154,39 @@ const getSlug = ({ project, name }: { project: Task; name: string }) => {
 
 const convertDate = (timestamp: string) => {
   return new Date(parseInt(timestamp)).toISOString().split('T')[0]
+}
+
+/**
+ * Get project status
+ **/
+
+const getProjectStatus = ({
+  project,
+  existing,
+  sla,
+  spaces
+}: {
+  project: Task
+  sla: string | null
+  existing: TaskMetadata
+  spaces: Space[]
+}): string => {
+  // set a project as maintained
+  if (sla) {
+    return 'Maintained'
+  }
+  const spaceStatus = spaces.find((space) => space.id === project.space.id)?.name?.trim()
+  // if there's an already existing record of this project and spaces are empty
+  if (!spaceStatus && existing.creativeWorkStatus) {
+    return existing.creativeWorkStatus
+  }
+  // NOTE: this could break the statuses if the name for 'post-project' space changes
+  // non maintained projects
+  if (spaceStatus?.toLowerCase() === 'post-project') {
+    return spaceStatus
+  }
+  // default as all projects start as active
+  return 'Active'
 }
 
 /**
