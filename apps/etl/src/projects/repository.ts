@@ -159,7 +159,6 @@ export const IProjectsRepository = {
 
       if (taskResponse.data.last_page || taskResponse.data.tasks.length === 0) {
         isLastPage = true
-        break
       }
 
       page++

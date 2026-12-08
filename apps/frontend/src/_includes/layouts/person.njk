@@ -70,10 +70,7 @@ layout: layouts/agent.njk
 			{% if previousObj %}
 				<li>
 					<a href="{{ previousObj.url }}">
-						<iconify-icon
-							icon="ion:chevron-back-sharp"
-							
-						></iconify-icon>
+						<iconify-icon icon="ion:chevron-back-sharp"></iconify-icon>
 						{{- previousObj.data.name -}}
 					</a>
 				</li>
@@ -82,10 +79,7 @@ layout: layouts/agent.njk
 				<li>
 					<a href="{{ nextObj.url }}">
 						{{- nextObj.data.name -}}
-						<iconify-icon
-							icon="ion:chevron-forward-sharp"
-							
-						></iconify-icon>
+						<iconify-icon icon="ion:chevron-forward-sharp"></iconify-icon>
 					</a>
 				</li>
 			{% endif %}

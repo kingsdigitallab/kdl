@@ -1,4 +1,4 @@
-import type { Member, Task } from './types.ts'
+import type { Task } from './types.ts'
 import { IProjectsRepository } from './repository.ts'
 import { batchMap, sleep } from '../utils/index.ts'
 
@@ -58,7 +58,9 @@ export const projectsSyncIdFileUseCase = async ({
       title: [...activeTasks, ...archivedTasks].find((y) => y.id === x)?.name ?? undefined
     }))
     storageModule.writeFile({ dir, content: JSON.stringify(ids), filename: PROJECTS_IDS_FILENAME })
-  } catch (error) {}
+  } catch (error) {
+    console.log(error)
+  }
 }
 
 export const projectGenerateMarkdownFromIdsUseCase = async ({

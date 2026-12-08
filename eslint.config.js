@@ -6,9 +6,6 @@ import prettierConfig from "eslint-config-prettier";
 import { defineConfig } from "eslint/config";
 
 export const config = defineConfig(
-	{
-		ignores: ["frontend/public/sla-acpp"],
-	},
 	js.configs.recommended,
 	ts.configs.recommended,
 	{

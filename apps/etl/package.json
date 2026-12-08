@@ -9,7 +9,8 @@
     "write-projects": "node --env-file=.env ./cmd/index.ts --action=write-projects --dest='../../docs'",
     "write-orgs": "node --env-file=.env ./cmd/index.ts --action=write-orgs --dest='../../docs'",
     "write-people": "node --env-file=.env ./cmd/index.ts --action=write-people --dest='../../docs'",
-    "cli": "node --env-file=.env ./cmd/index.ts"
+    "cli": "node --env-file=.env ./cmd/index.ts",
+    "lint": "prettier --check . && eslint ."
   },
   "engines": {
     "node": ">=24"

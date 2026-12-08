@@ -14,7 +14,7 @@
 	},
 	"scripts": {
 		"dev": "pnpm run --parallel dev",
-		"lint": "pnpm run lint",
+		"lint": "pnpm --filter=./apps/** lint",
 		"format": "prettier --write .",
 		"build": "pnpm --filter kdl-frontend run build",
 		"sync": "pnpm --filter etl run sync && pnpm --filter etl run write-projects && pnpm --filter etl run write-orgs && pnpm --filter etl run write-people",

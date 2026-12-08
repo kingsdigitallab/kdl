@@ -1,24 +1,23 @@
 {% extends "layouts/base.njk" %}
 
 {% block stylesheets %}
-  <link rel="stylesheet" href="/assets/stylesheets/main.css" />
-  <link rel="stylesheet" href="/assets/reveal/reveal.css" />
-  <link rel="stylesheet"
-        href="/assets/stylesheets/slides/{{ slide.theme or 'light' }}.css" />
-{% endblock stylesheets %}
+	<link rel="stylesheet" href="/assets/stylesheets/main.css" />
+	<link rel="stylesheet" href="/assets/reveal/reveal.css" />
+	<link rel="stylesheet" href="/assets/stylesheets/slides/{{ slide.theme or 'light' }}.css" />
+{% endblock %}
 
 {% block main %}
-  <main class="reveal">
-    <div class="slides">{{ content | safe }}</div>
-  </main>
-{% endblock main %}
+	<main class="reveal">
+		<div class="slides">{{ content | safe }}</div>
+	</main>
+{% endblock %}
 
 {% block bodyEnd %}
-  {% mermaid_js %}
-  <script src="/assets/reveal/reveal.js"></script>
-  <script src="/assets/reveal/plugin/highlight.js"></script>
-  <script src="/assets/reveal/plugin/notes.js"></script>
-  <script>
+	{% mermaid_js %}
+	<script src="/assets/reveal/reveal.js"></script>
+	<script src="/assets/reveal/plugin/highlight.js"></script>
+	<script src="/assets/reveal/plugin/notes.js"></script>
+	<script>
     Reveal.initialize({
       autoSlide: {{ slide.auto or false }},
       controls: true,
@@ -39,4 +38,4 @@
       }
     });
   </script>
-{% endblock bodyEnd %}
+{% endblock %}
