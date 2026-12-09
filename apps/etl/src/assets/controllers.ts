@@ -1,4 +1,5 @@
 import { getStorageModule } from '../infrastructure/storage.ts'
+import { err } from '../utils/errors.ts'
 import { assetsEvalUseCase } from './get.ts'
 import { assetsSyncUseCase } from './update.ts'
 
@@ -10,8 +11,7 @@ export const assetsEvalController = async ({
   mode: 'blog' | 'projects' | 'slides'
 }) => {
   if (!dir) {
-    console.error(`You need to provide a dir`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a dir` })
   }
   const storageModule = getStorageModule()
   return assetsEvalUseCase({ dir, storageModule, mode })
@@ -25,8 +25,7 @@ export const assetsSyncController = async ({
   mode: 'blog' | 'projects' | 'slides'
 }) => {
   if (!dir) {
-    console.error(`You need to provide a dir`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a dir` })
   }
   const storageModule = getStorageModule()
   return assetsSyncUseCase({ dir, storageModule, mode })

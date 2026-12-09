@@ -301,6 +301,18 @@ export type TaskMetadata = {
   }[]
 }
 
+export type OrganisationMetadata = {
+  title: string
+  alternateName: string | null
+  tags: string[]
+  slug: string
+  foundingDate: string | null
+  dissolutionDate: string | null
+  parentOrganisation: { name: string; slug: string; alternateName: string } | null
+  subOrganisations: { name: string; slug: string; alternateName: string | null }[]
+  urls: { type: string; url: string }[]
+}
+
 export type Member = {
   name: string
   slug: string

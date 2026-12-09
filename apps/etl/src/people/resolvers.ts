@@ -27,6 +27,5 @@ export const peopleConvertToYamlResolver = async ({
     '---',
     ''
   ].join('\n')
-  const formatted = await formatMarkdown({ content: mdContent })
-  return formatted
+  return await formatMarkdown({ content: mdContent })
 }

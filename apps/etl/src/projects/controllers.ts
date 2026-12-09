@@ -13,6 +13,7 @@ import {
 import { getProjectsRepository } from './repository.ts'
 import { getStorageModule } from '../infrastructure/storage.ts'
 import { getPeopleRepository } from '../people/repository.ts'
+import { err } from '../utils/errors.ts'
 
 export const projectsListActiveProjectsController = async ({
   apiKey,
@@ -26,20 +27,16 @@ export const projectsListActiveProjectsController = async ({
   teamId?: string
 }) => {
   if (!apiKey) {
-    console.error(`You need to provide an API Key`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API Key` })
   }
   if (!apiUrl) {
-    console.error(`You need to provide an API URL`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API URL` })
   }
   if (!teamId) {
-    console.error(`You need to provide a Team ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Team ID` })
   }
   if (!customItemId) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Custom item ID` })
   }
   return await projectListActiveProjectsUseCase({
     apiKey,
@@ -62,21 +59,18 @@ export const projectsListArchivedProjectsController = async ({
   teamId?: string
 }) => {
   if (!apiKey) {
-    console.error(`You need to provide an API Key`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API Key` })
   }
   if (!apiUrl) {
-    console.error(`You need to provide an API URL`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API URL` })
   }
   if (!teamId) {
-    console.error(`You need to provide a Team ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Team ID` })
   }
   if (!customItemId) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Custom item ID` })
   }
+
   return await projectListArchivedProjectsUseCase({
     apiKey,
     apiUrl,
@@ -100,24 +94,19 @@ export const projectsSyncIdFileController = async ({
   dir?: string
 }) => {
   if (!apiKey) {
-    console.error(`You need to provide an API Key`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API Key` })
   }
   if (!apiUrl) {
-    console.error(`You need to provide an API URL`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API URL` })
   }
   if (!teamId) {
-    console.error(`You need to provide a Team ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Team ID` })
   }
   if (!customItemId) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Custom item ID` })
   }
   if (!dir) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a dir` })
   }
   return await projectsSyncIdFileUseCase({
     apiKey,
@@ -142,20 +131,16 @@ export const projectsGenerateMarkdownFromIdsController = async ({
   dir?: string
 }) => {
   if (!apiKey) {
-    console.error(`You need to provide an API Key`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API Key` })
   }
   if (!apiUrl) {
-    console.error(`You need to provide an API URL`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API URL` })
   }
   if (!teamId) {
-    console.error(`You need to provide a Team ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Team ID` })
   }
   if (!dir) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a dir` })
   }
   const projectsRepository = getProjectsRepository()
   const storageModule = getStorageModule()
@@ -184,24 +169,19 @@ export const projectsGenerateMarkdownFromActiveProjectsController = async ({
   dir?: string
 }) => {
   if (!apiKey) {
-    console.error(`You need to provide an API Key`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API Key` })
   }
   if (!apiUrl) {
-    console.error(`You need to provide an API URL`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API URL` })
   }
   if (!teamId) {
-    console.error(`You need to provide a Team ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Team ID` })
   }
   if (!customItemId) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Custom item ID` })
   }
   if (!dir) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a dir` })
   }
   const projectsRepository = getProjectsRepository()
   const storageModule = getStorageModule()
@@ -231,24 +211,19 @@ export const projectsGenerateMarkdownFromArchivedProjectsController = async ({
   dir?: string
 }) => {
   if (!apiKey) {
-    console.error(`You need to provide an API Key`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API Key` })
   }
   if (!apiUrl) {
-    console.error(`You need to provide an API URL`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide an API URL` })
   }
   if (!teamId) {
-    console.error(`You need to provide a Team ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Team ID` })
   }
   if (!customItemId) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a Custom item ID` })
   }
   if (!dir) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a dir` })
   }
   const projectsRepository = getProjectsRepository()
   const storageModule = getStorageModule()
@@ -266,8 +241,7 @@ export const projectsGenerateMarkdownFromArchivedProjectsController = async ({
 
 export const projectsGeneratePeopleFromDirController = async ({ dir }: { dir?: string }) => {
   if (!dir) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a dir` })
   }
   const projectsRepository = getProjectsRepository()
   const storageModule = getStorageModule()
@@ -283,8 +257,7 @@ export const projectsGeneratePeopleFromDirController = async ({ dir }: { dir?: s
 
 export const projectsEvaluateProjectsController = ({ dir }: { dir?: string }) => {
   if (!dir) {
-    console.error(`You need to provide a Custom item ID`)
-    return
+    return err({ reason: 'Input error', message: `You need to provide a dir` })
   }
   const projectsRepository = getProjectsRepository()
   return projectsEvaluateProjectsFromDirUseCase({ dir, projectsRepository })

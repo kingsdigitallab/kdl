@@ -1,5 +1,6 @@
 import prettier from 'prettier'
 import * as prettierPluginSortImports from 'prettier-plugin-sort-imports'
+import { err, ok } from './errors.ts'
 /**
  * Format markdown content using Prettier
  */
@@ -15,12 +16,11 @@ export const formatMarkdown = async ({ content }: { content: string }) => {
       parser: 'markdown',
       plugins: [prettierPluginSortImports]
     })
-    return formatted
+    return ok(formatted)
   } catch (error) {
-    console.warn(
-      'Failed to format markdown with Prettier:',
-      typeof error === 'object' && error && 'message' in error ? error?.message : ''
-    )
-    return content
+    return err({
+      reason: 'File error',
+      message: `Failed to format markdown with Prettier: ${error}`
+    })
   }
 }

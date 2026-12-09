@@ -6,6 +6,7 @@ import {
   projectsGeneratePeopleFromDirController,
   projectsSyncIdFileController
 } from '../src/projects/controllers.ts'
+import { errFmtCLI, type ErrTypes } from '../src/utils/errors.ts'
 
 type Args = '--action' | '--dest' | '--item-id'
 type Required = { required: true; message: string; options?: string[] }
@@ -14,7 +15,7 @@ type Optional = { required: false }
 export const getArg = (arg: Args, options: Optional | Required) => {
   const index = process.argv.findIndex((el) => el.startsWith(arg))
   if (options.required && index === -1) {
-    console.log(options.message)
+    console.error(options.message)
     process.exit(1)
   }
   if (index === -1) {
@@ -22,11 +23,11 @@ export const getArg = (arg: Args, options: Optional | Required) => {
   }
   const value = String(process.argv[index].split('=')[1])
   if (options.required && value === 'undefined') {
-    console.log(options.message)
+    console.error(options.message)
     process.exit(1)
   }
   if (options?.required && options.options && !options.options.find((option) => option === value)) {
-    console.log(`${arg} must be one of [${options.options.join(', ')}]; it was: ${value}`)
+    console.error(`${arg} must be one of [${options.options.join(', ')}]; it was: ${value}`)
     process.exit(1)
   }
 
@@ -71,65 +72,109 @@ const main = async () => {
   })
 
   if (args['--action'] === 'sync') {
-    await projectsSyncIdFileController({
+    const [errors, results] = await projectsSyncIdFileController({
       teamId,
       apiKey,
       apiUrl,
       dir: args['--dest'],
       customItemId: args['--item-id']
     })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
+    console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'write-projects') {
-    await projectsGenerateMarkdownFromIdsController({
+    const [errors, results] = await projectsGenerateMarkdownFromIdsController({
       teamId,
       apiKey,
       apiUrl,
       dir: args['--dest']
     })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
+    console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'write-orgs') {
-    await organisationsSyncFromProjectsIdsFileController({
+    const [errors, results] = await organisationsSyncFromProjectsIdsFileController({
       teamId,
       apiKey,
       apiUrl,
       dir: args['--dest']
     })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
+    console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'write-people') {
-    await projectsGeneratePeopleFromDirController({ dir: args['--dest'] })
+    const [errors, results] = await projectsGeneratePeopleFromDirController({ dir: args['--dest'] })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
+    console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'evaluate') {
-    const results = projectsEvaluateProjectsController({ dir: args['--dest'] })
-    if (results?.duplicates) {
+    const [errors, results] = projectsEvaluateProjectsController({ dir: args['--dest'] })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
+    if (results.duplicates) {
       console.log(JSON.stringify(results.duplicates, null, 2))
     }
   }
   if (args['--action'] === 'assets-evaluate-blog') {
-    const results = await assetsEvalController({ dir: args['--dest'], mode: 'blog' })
+    const [errors, results] = await assetsEvalController({ dir: args['--dest'], mode: 'blog' })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
     console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'assets-sync-blog') {
-    const results = await assetsSyncController({ dir: args['--dest'], mode: 'blog' })
+    const [errors, results] = await assetsSyncController({ dir: args['--dest'], mode: 'blog' })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
     console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'assets-evaluate-projects') {
-    const results = await assetsEvalController({ dir: args['--dest'], mode: 'projects' })
+    const [errors, results] = await assetsEvalController({ dir: args['--dest'], mode: 'projects' })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
     console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'assets-sync-projects') {
-    const results = await assetsSyncController({ dir: args['--dest'], mode: 'projects' })
+    const [errors, results] = await assetsSyncController({ dir: args['--dest'], mode: 'projects' })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
     console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'assets-evaluate-slides') {
-    const results = await assetsEvalController({ dir: args['--dest'], mode: 'slides' })
+    const [errors, results] = await assetsEvalController({ dir: args['--dest'], mode: 'slides' })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
     console.log(JSON.stringify(results, null, 2))
   }
   if (args['--action'] === 'assets-sync-slides') {
-    const results = await assetsSyncController({ dir: args['--dest'], mode: 'slides' })
+    const [errors, results] = await assetsSyncController({ dir: args['--dest'], mode: 'slides' })
+    if (errors !== null) {
+      return handleExit(errors)
+    }
     console.log(JSON.stringify(results, null, 2))
   }
   console.log(`Action: ${args['--action']}`)
   console.timeEnd('etl')
+}
+
+const handleExit = (errors: ErrTypes) => {
+  const err = errFmtCLI(errors)
+  console.error(err)
+  console.timeEnd('etl')
+  process.exit(err[0])
 }
 
 main()

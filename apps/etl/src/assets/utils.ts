@@ -2,6 +2,7 @@ import grayMatter from 'gray-matter'
 import slugify from '@sindresorhus/slugify'
 import yaml from 'yaml'
 import { formatMarkdown } from '../utils/markdown.ts'
+import type { ErrTypes } from '../utils/errors.ts'
 
 export const evalAssetsInMarkdown =
   ({
@@ -18,8 +19,8 @@ export const evalAssetsInMarkdown =
       | undefined
   }) =>
   async (
-    prom: Promise<{ file?: string; filename: string }[]>,
-    { filename, file }: { file: string | undefined; filename: string }
+    prom: Promise<{ data: { file?: string; filename: string }[]; errors: ErrTypes[] }>,
+    { filename, file }: { file: string | null; filename: string }
   ) => {
     const acc = await prom
     if (!file) {
@@ -62,7 +63,12 @@ export const evalAssetsInMarkdown =
     })
     if (changed) {
       const writeContent = ['---', yaml.stringify(data), '---', '', updated].join('\n')
-      acc.push({ file: await formatMarkdown({ content: writeContent }), filename })
+      const [formatted_error, formatted] = await formatMarkdown({ content: writeContent })
+      if (formatted_error != null) {
+        acc.errors.push(formatted_error)
+        return acc
+      }
+      acc.data.push({ file: formatted, filename })
     }
     return acc
   }

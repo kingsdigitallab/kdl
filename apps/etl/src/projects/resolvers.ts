@@ -5,6 +5,7 @@ import { IProjectsRepository } from './repository.ts'
 import yaml from 'yaml'
 import { formatMarkdown } from '../utils/markdown.ts'
 import { slugify } from '../utils/index.ts'
+import { err, ok, type ErrTypes } from '../utils/errors.ts'
 
 export const projectsConvertToYamlResolver = async ({
   project,
@@ -16,7 +17,9 @@ export const projectsConvertToYamlResolver = async ({
   spaces: Space[]
   outputPath: string
   projectsRepository: typeof IProjectsRepository
-}): Promise<{ metadata: TaskMetadata; content: string | null } | null> => {
+}): Promise<
+  [ErrTypes, null] | [null, { metadata: TaskMetadata; content: string | null } | null]
+> => {
   // Get name
   const name = getName({ project })
   // Get slug
@@ -30,7 +33,7 @@ export const projectsConvertToYamlResolver = async ({
     // NOTE: there are files inside the md folder that have been edited manually/have no information in clickup
     // this skips these files from being overwritten
     console.error(` - No project start date found for ${name}, skipping`)
-    return null
+    return ok(null)
     // continue
   }
 
@@ -45,10 +48,13 @@ export const projectsConvertToYamlResolver = async ({
     : ''
 
   const datePrefix = foundingDate ? `${foundingDate}-` : '1970-01-01-'
-  const existing = projectsRepository.getTaskFromFile({
+  const [existing_errors, existing] = projectsRepository.getTaskFromFile({
     dir: outputPath,
     filename: `${datePrefix}${slug}.md`
   })
+  if (existing_errors != null) {
+    return err(existing_errors)
+  }
 
   const sla = getSLADates({ data: project })
 
@@ -112,12 +118,15 @@ export const projectsConvertToYamlResolver = async ({
     '',
     existing?.content ? existing.content.split('---')[2].trim() : ''
   ].join('\n')
-  const formattedContent = await formatMarkdown({ content: writeContent })
+  const [formattedContent_error, formattedContent] = await formatMarkdown({ content: writeContent })
+  if (formattedContent_error !== null) {
+    return err(formattedContent_error)
+  }
 
-  return {
+  return ok({
     metadata: frontmatter,
     content: formattedContent
-  }
+  })
 }
 
 /**

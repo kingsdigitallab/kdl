@@ -1,6 +1,8 @@
 import yaml from 'yaml'
 import { formatMarkdown } from '../utils/markdown.ts'
 import { slugify } from '../utils/index.ts'
+import { err, ok } from '../utils/errors.ts'
+import type { OrganisationMetadata } from '../projects/types.ts'
 
 export const organisationsConvertToYamlResolver = async ({
   name,
@@ -36,7 +38,7 @@ export const organisationsConvertToYamlResolver = async ({
     parentOrganisation: parent_organisation,
     subOrganisations: sub_organisations,
     urls
-  }
+  } as OrganisationMetadata
 
   const writeContent = [
     '---',
@@ -45,10 +47,12 @@ export const organisationsConvertToYamlResolver = async ({
     '',
     content ? content.split('---')[2].trim() : ''
   ].join('\n')
-  const formattedContent = await formatMarkdown({ content: writeContent })
-
-  return {
-    metadata: frontmatter,
-    content: formattedContent
+  const [formatted_error, formatted] = await formatMarkdown({ content: writeContent })
+  if (formatted_error != null) {
+    return err(formatted_error)
   }
+  return ok({
+    metadata: frontmatter,
+    content: formatted
+  })
 }

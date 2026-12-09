@@ -4,6 +4,7 @@ import slugify from '@sindresorhus/slugify'
 import { renameSync } from 'node:fs'
 import { IMAGES_DIR } from '../utils/vars.ts'
 import { evalAssetsInMarkdown } from './utils.ts'
+import { err, ok, type ErrTypes } from '../utils/errors.ts'
 
 export const assetsSyncUseCase = async ({
   dir,
@@ -16,12 +17,27 @@ export const assetsSyncUseCase = async ({
 }) => {
   const mode_dir = join(dir, mode)
   const assets_dir = join(dir, IMAGES_DIR, mode)
-  const assets_files = storageModule.listFiles({ dir: assets_dir })
-  const docs_files = storageModule.listFiles({ dir: mode_dir })
-  const files = docs_files?.map((filename) => ({
-    filename,
-    file: storageModule.readFile({ dir: mode_dir, filename })?.toString()
-  }))
+  const [assets_files_error, assets_files] = storageModule.listFiles({ dir: assets_dir })
+  if (assets_files_error != null) {
+    return err(assets_files_error)
+  }
+  const [docs_files_error, docs_files] = storageModule.listFiles({ dir: mode_dir })
+  if (docs_files_error != null) {
+    return err(docs_files_error)
+  }
+  const files = docs_files.map((filename) => {
+    const [error, buffer] = storageModule.readFile({ dir: mode_dir, filename })
+    if (error != null) {
+      return {
+        filename,
+        file: null
+      }
+    }
+    return {
+      filename,
+      file: buffer.toString()
+    }
+  })
   const to_update = assets_files
     ?.map((asset) => {
       const original = asset
@@ -40,10 +56,16 @@ export const assetsSyncUseCase = async ({
       }
     })
     .filter((x) => x !== null)
-  const updated = await files?.reduce(
+  const { errors, data } = await files.reduce(
     evalAssetsInMarkdown({ assets: to_update }),
-    Promise.resolve([]) as Promise<{ file?: string; filename: string }[]>
+    Promise.resolve({ data: [], errors: [] }) as Promise<{
+      data: { file?: string; filename: string }[]
+      errors: ErrTypes[]
+    }>
   )
+  if (errors.length > 0) {
+    return err(errors[0])
+  }
   // rename assets
   to_update
     ?.filter((asset) => asset.rename)
@@ -51,10 +73,10 @@ export const assetsSyncUseCase = async ({
       renameSync(join(assets_dir, original), join(assets_dir, `${slug}.${extension}`))
     })
   // write files
-  updated?.forEach(({ file, filename }) => {
+  data.forEach(({ file, filename }) => {
     if (file) storageModule.writeFile({ dir: mode_dir, filename, content: file })
   })
-  return {
+  return ok({
     message: 'ok'
-  }
+  })
 }
