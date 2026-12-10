@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest run",
     "sync": "node --env-file=.env ./cmd/index.ts --action=sync --dest='../../docs' --item-id=1004",
     "write-projects": "node --env-file=.env ./cmd/index.ts --action=write-projects --dest='../../docs'",
     "write-orgs": "node --env-file=.env ./cmd/index.ts --action=write-orgs --dest='../../docs'",

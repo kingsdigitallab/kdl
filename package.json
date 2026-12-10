@@ -20,7 +20,7 @@
 		"sync": "pnpm --filter etl run sync && pnpm --filter etl run write-projects && pnpm --filter etl run write-orgs && pnpm --filter etl run write-people",
 		"cli": "pnpm --filter etl run cli",
 		"release": "release-it",
-		"test": "pnpm --filter kdl-frontend run test"
+		"test": "pnpm --filter=./apps/** run test"
 	},
 	"type": "module",
 	"devDependencies": {
