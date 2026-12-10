@@ -1,4 +1,11 @@
-import { existsSync, mkdirSync, writeFileSync, readFileSync, readdirSync } from 'node:fs'
+import {
+  existsSync,
+  mkdirSync,
+  writeFileSync,
+  readFileSync,
+  readdirSync,
+  renameSync
+} from 'node:fs'
 import { join } from 'node:path'
 import { err, ok } from '../utils/errors.ts'
 
@@ -22,6 +29,10 @@ export const IStorageFileSystem = {
     }
     writeFileSync(join(dir, filename), content)
     return ok({ message: `File written` })
+  },
+  renameFile: ({ from, to }: { from: string; to: string }) => {
+    renameSync(from, to)
+    return ok({ message: `File renamed` })
   }
 }
 
