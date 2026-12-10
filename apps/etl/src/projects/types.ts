@@ -322,3 +322,11 @@ export type Member = {
     slug: string
   }
 }
+
+export type AssetParsed = {
+  original: string
+  extension: string | undefined
+  without_extension: string
+  slug: string
+  rename: boolean
+}

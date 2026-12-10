@@ -45,14 +45,6 @@ export const organisationCreateOrganisationsUseCase = async ({
           alternate_name: existing_org?.metadata?.alternateName ?? null,
           sub_organisations: existing_org?.metadata?.subOrganisations ?? [],
           content: existing_org?.content
-        }).then(([error, data]) => {
-          if (error != null) {
-            return err(error)
-          }
-          storageModule.writeFile({ dir: orgDir, content: data.content, filename: `${slug}.md` })
-          return ok({
-            ...data
-          })
         })
       })
   ).then((res) =>
@@ -74,5 +66,12 @@ export const organisationCreateOrganisationsUseCase = async ({
   if (errors.length > 0) {
     return err(errors[0])
   }
+  created.forEach((data) =>
+    storageModule.writeFile({
+      dir: orgDir,
+      content: data.content,
+      filename: `${data.metadata.slug}.md`
+    })
+  )
   return ok(created)
 }
