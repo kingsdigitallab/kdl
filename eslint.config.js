@@ -1,17 +1,16 @@
-const js = require("@eslint/js");
-const cypress = require("eslint-plugin-cypress");
-const babelParser = require("@babel/eslint-parser");
-const globals = require("globals");
-const prettierConfig = require("eslint-config-prettier");
+import js from "@eslint/js";
+import ts from "typescript-eslint";
+// const babelParser = require("@babel/eslint-parser");
+import globals from "globals";
+import prettierConfig from "eslint-config-prettier";
+import { defineConfig } from "eslint/config";
 
-module.exports = [
-	{
-		ignores: ["frontend/public/sla-acpp"],
-	},
+export const config = defineConfig(
 	js.configs.recommended,
+	ts.configs.recommended,
 	{
 		languageOptions: {
-			parser: babelParser,
+			// parser: babelParser,
 			parserOptions: {
 				requireConfigFile: false,
 			},
@@ -22,9 +21,5 @@ module.exports = [
 			},
 		},
 	},
-	{
-		files: ["cypress/**/*.js"],
-		...cypress.configs.recommended,
-	},
 	prettierConfig,
-];
+);

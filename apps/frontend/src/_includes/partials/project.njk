@@ -1,0 +1,30 @@
+{%- if showTitle %}
+	{%- if level -%}
+		{% set tag = ["h", level] | join %}
+		<{{tag }}>
+		  {{- project.data.title | safe -}}
+    </{{tag }}>
+	{% else %}
+		<h2>
+			{{- project.data.title | safe -}}
+		</h2>
+	{%- endif -%}
+{%- endif -%}
+
+{% if project.data.departments.length > 0 %}
+	<p>
+		{%- for department in project.data.departments %}
+			{% set organisation = department %}
+			{% include "partials/organisation.njk" %}
+			{%- if not loop.last -%}
+				,
+			{% endif -%}
+		{% endfor %}
+	</p>
+{% endif %}
+{% if project.data.foundingDate %}
+	{% set obj = project.data %}
+	<p>
+		{% include "partials/dates.njk" %}
+	</p>
+{% endif %}
