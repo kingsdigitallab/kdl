@@ -9,7 +9,7 @@ tags:
 alternateName: null
 slug: algorithmic-justice-beyond-binary-engaging-the-public-and-shaping-ethical-ai-in-justice-systems
 foundingDate: 2025-07-01
-dissolutionDate: 2026-11-30
+dissolutionDate: 2027-01-31
 creativeWorkStatus: Active
 feature:
   image: /assets/images/projects/algorithmicjustice.jpg
@@ -53,6 +53,9 @@ members:
   - name: Geoffroy Noël
     slug: geoffroy-noel
     roleName: Research Software Engineer
+  - name: Zihao Lu
+    slug: zihao-lu
+    roleName: Research Software Designer
   - name: Dan Hunter
     slug: dan-hunter
     roleName: Principal investigator
