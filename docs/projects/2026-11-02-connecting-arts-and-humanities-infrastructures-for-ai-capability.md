@@ -1,11 +1,11 @@
 ---
 draft: true
-title: UKRI AI Priority Programme
-name: UKRI AI Priority Programme
+title: Connecting Arts and Humanities Infrastructures for AI Capability
+name: Connecting Arts and Humanities Infrastructures for AI Capability
 tags:
     - projects
 alternateName: " AI4humanities"
-slug: ukri-ai-priority-programme
+slug: connecting-arts-and-humanities-infrastructures-for-ai-capability
 foundingDate: 2026-11-02
 dissolutionDate: 2027-04-30
 creativeWorkStatus: Active
