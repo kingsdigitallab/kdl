@@ -121,7 +121,7 @@ sla:
   end: null
 ---
 
-"Despite considerable investment in national compute resources and the increasing profile of AI augmented reseach methods, uptake by some sections of the Arts and Humanities (A&H) research community is relatively low. This project explores the challenges of connecting data from estabished national A&H data services, from active research projects and from project archives, to the capabilities of compute at scale, particularly through use of LLMs.
+Despite considerable investment in national compute resources and the increasing profile of AI augmented reseach methods, uptake by some sections of the Arts and Humanities (A&H) research community is relatively low. This project explores the challenges of connecting data from estabished national A&H data services, from active research projects and from project archives, to the capabilities of compute at scale, particularly through use of LLMs.
 
 The project approaches this challenge from a range of stakeholder perspectives:
 
@@ -131,4 +131,4 @@ The project approaches this challenge from a range of stakeholder perspectives:
 
 Building on a well-received proof-of-concept approach to visually constructing [research workflows](/projects/federation-of-compute-and-infrastructures-in-the-arts-and-humanities/), this project further explores a node-based model designed to sequence common workflow processes and to test and validate this approach against multiple real-world use cases from all of our identified stakeholders.
 
-Through several workshops we will refine a roadmap and develop a minimal viable product that addresses a prioritised selection of the structural, technical and intellectual challenges discovered"
+Through several workshops we will refine a roadmap and develop a minimal viable product that addresses a prioritised selection of the structural, technical and intellectual challenges discovered
