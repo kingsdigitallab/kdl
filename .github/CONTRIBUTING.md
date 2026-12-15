@@ -40,6 +40,13 @@ docs
 
 ### Editing via text editor
 
+Fetch the latest changes in the content branch:
+
+```bash
+git checkout content
+git pull --no-edit
+```
+
 #### With frontmatter
 
 You'll need a text editor such as [VSCodium](https://vscodium.com/) with the [Frontmatter](https://frontmatter.codes/) extension.
