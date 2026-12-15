@@ -129,6 +129,6 @@ The project approaches this challenge from a range of stakeholder perspectives:
 - institutions with different levels of compute provision for research staff and trying to enable adoption of new methods
 - researchers with less technical experience or access to expertise seeking to take advantage of AI methods
 
-Building on a well-received proof-of-concept approach to visually constructing [research workflows](/kdl/projects/federation-of-compute-and-infrastructures-in-the-arts-and-humanities/), this project further explores a node-based model designed to sequence common workflow processes and to test and validate this approach against multiple real-world use cases from all of our identified stakeholders.
+Building on a well-received proof-of-concept approach to visually constructing [research workflows](/projects/federation-of-compute-and-infrastructures-in-the-arts-and-humanities/), this project further explores a node-based model designed to sequence common workflow processes and to test and validate this approach against multiple real-world use cases from all of our identified stakeholders.
 
 Through several workshops we will refine a roadmap and develop a minimal viable product that addresses a prioritised selection of the structural, technical and intellectual challenges discovered"
