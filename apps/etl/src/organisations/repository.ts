@@ -11,28 +11,30 @@ export const IOrganisationsRepository = {
       return err({ reason: 'Filesystem error', message: `Couldn't read dir ${fundersDir}` })
     }
     const existingFiles = readdirSync(fundersDir)
-    const { data, errors } = existingFiles.reduce(
-      (acc, file) => {
-        const content = readFileSync(join(fundersDir, file), 'utf8')
-        const match = content.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/)
-        if (!match) {
-          acc.errors.push({
-            reason: 'Invalid Data',
-            message: `File ${file} doesn't contain valid markdown data`
+    const { data, errors } = existingFiles
+      .filter((filename) => filename.endsWith('.md'))
+      .reduce(
+        (acc, file) => {
+          const content = readFileSync(join(fundersDir, file), 'utf8')
+          const match = content.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/)
+          if (!match) {
+            acc.errors.push({
+              reason: 'Invalid Data',
+              message: `File ${file} doesn't contain valid markdown data`
+            })
+            return acc
+          }
+          acc.data.push({
+            content: content,
+            metadata: yaml.parse(match[1]) as OrganisationMetadata
           })
           return acc
+        },
+        { data: [], errors: [] } as {
+          data: { content: string; metadata: OrganisationMetadata }[]
+          errors: ErrTypes[]
         }
-        acc.data.push({
-          content: content,
-          metadata: yaml.parse(match[1]) as OrganisationMetadata
-        })
-        return acc
-      },
-      { data: [], errors: [] } as {
-        data: { content: string; metadata: OrganisationMetadata }[]
-        errors: ErrTypes[]
-      }
-    )
+      )
     if (errors.length > 0) {
       return err(errors[0])
     }

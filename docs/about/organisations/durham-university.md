@@ -1,8 +1,9 @@
 ---
 title: Durham University
-tags:
-    - organisations
 alternateName: null
+tags:
+  - organisations
+  - departments
 slug: durham-university
 foundingDate: null
 dissolutionDate: null

@@ -361,7 +361,7 @@ const parseMemberStr = ({ str, roleName }: { str?: string | string[]; roleName: 
     const first_name = str.slice(0, str.indexOf('['))
     const later_names = str.match(/\][^[]*?\[/g)
     const names = [first_name, ...(later_names ?? [])].map((str) =>
-      str.replaceAll(']', '').replaceAll('[', '').replaceAll(',', '').trim()
+      str.replaceAll(']', '').replaceAll('[', '').replaceAll(',', '').replaceAll(';', '').trim()
     )
     const orgs =
       str.match(/\[[^[]*?\]/g)?.map((str) => str.replaceAll(']', '').replaceAll('[', '').trim()) ??
