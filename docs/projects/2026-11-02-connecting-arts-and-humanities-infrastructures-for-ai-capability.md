@@ -74,43 +74,43 @@ members:
     inOrganisation:
       name: University of Brighton
       slug: university-of-brighton
-  - name: ; Matt Penn
+  - name: Matt Penn
     slug: matt-penn
     roleName: Researcher
     inOrganisation:
       name: King's College London
       slug: kings-college-london
-  - name: ; William Deadman
+  - name: William Deadman
     slug: william-deadman
     roleName: Researcher
     inOrganisation:
       name: Durham University
       slug: durham-university
-  - name: ; Max Gallant
+  - name: Max Gallant
     slug: max-gallant
     roleName: Researcher
     inOrganisation:
       name: University of Brighton
       slug: university-of-brighton
-  - name: ; Time Evans
+  - name: Time Evans
     slug: time-evans
     roleName: Researcher
     inOrganisation:
       name: University of York
       slug: university-of-york
-  - name: ; Paul Rayson
+  - name: Paul Rayson
     slug: paul-rayson
     roleName: Researcher
     inOrganisation:
       name: Lancaster University
       slug: lancaster-university
-  - name: ; Ignatius Ezeani
+  - name: Ignatius Ezeani
     slug: ignatius-ezeani
     roleName: Researcher
     inOrganisation:
       name: Lancaster University
       slug: lancaster-university
-  - name: ; John Pybus
+  - name: John Pybus
     slug: john-pybus
     roleName: Researcher
     inOrganisation:
