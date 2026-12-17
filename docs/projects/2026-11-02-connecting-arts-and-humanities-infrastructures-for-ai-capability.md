@@ -65,12 +65,6 @@ members:
     inOrganisation:
       name: University of Brighton
       slug: university-of-brighton
-  - name: James Graham
-    slug: james-graham
-    roleName: Co-Investigator
-    inOrganisation:
-      name: King's College London
-      slug: kings-college-london
   - name: Arianna Ciula
     slug: arianna-ciula
     roleName: Co-Investigator
