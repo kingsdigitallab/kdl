@@ -53,21 +53,30 @@ departments:
   - name: Central Directorate
     slug: central-directorate
 members:
-  - name: Arianna Ciula
-    slug: arianna-ciula
-    roleName: Co-lead; Neil Jakeman
+  - name: Mary Chester-Kadwell
+    slug: mary-chester-kadwell
+    roleName: Research Software Engineer
+  - name: David Man
+    slug: david-man
+    roleName: Research Software UI/UX designer
   - name: Karina Rodriguez Echavarria
     slug: karina-rodriguez-echavarria
     roleName: Principal investigator
     inOrganisation:
       name: University of Brighton
       slug: university-of-brighton
-  - name: James Graham
-    slug: james-graham
+  - name: Arianna Ciula
+    slug: arianna-ciula
     roleName: Co-Investigator
     inOrganisation:
-      name: King's College London
-      slug: kings-college-london
+      name: Co-lead
+      slug: co-lead
+  - name: Neil Jakeman
+    slug: neil-jakeman
+    roleName: Co-Investigator
+    inOrganisation:
+      name: Co-lead
+      slug: co-lead
   - name: Myrsini Samaroudi
     slug: myrsini-samaroudi
     roleName: Researcher
@@ -92,8 +101,8 @@ members:
     inOrganisation:
       name: University of Brighton
       slug: university-of-brighton
-  - name: Time Evans
-    slug: time-evans
+  - name: Tim Evans
+    slug: tim-evans
     roleName: Researcher
     inOrganisation:
       name: University of York
@@ -116,9 +125,18 @@ members:
     inOrganisation:
       name: University of Oxford
       slug: university-of-oxford
+  - name: James Graham
+    slug: james-graham
+    roleName: Researcher
+    inOrganisation:
+      name: King's College London
+      slug: kings-college-london
 sla:
   start: null
   end: null
+urls:
+  - name: Project URL
+    url: https://www.artsandhumanities.ai/
 ---
 
 Despite considerable investment in national compute resources and the increasing profile of AI augmented reseach methods, uptake by some sections of the Arts and Humanities (A&H) research community is relatively low. This project explores the challenges of connecting data from estabished national A&H data services, from active research projects and from project archives, to the capabilities of compute at scale, particularly through use of LLMs.
