@@ -34,8 +34,6 @@ departments:
     slug: kcl-arc
   - name: Oxford University
     slug: oxford-university
-  - name: University of Leicester
-    slug: university-of-leicester
   - name: Durham University
     slug: durham-university
   - name: University of Brighton
