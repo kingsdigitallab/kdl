@@ -6,7 +6,7 @@ tags:
 alternateName: null
 slug: intelligent-systems-for-screen-archivesv-issa
 foundingDate: 2025-01-16
-dissolutionDate: 2027-06-30
+dissolutionDate: 2027-08-31
 creativeWorkStatus: Active
 feature:
   image: /assets/images/projects/issa.jpg
