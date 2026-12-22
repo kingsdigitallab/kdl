@@ -31,11 +31,20 @@ In the local small-scale context of KDL operations, these wider debates push us 
 
 ## Gifts 
 
-TO ADD
+A Chinese colleague whom I met when they visited King's recently gave me a gift, a bookmark with the picture of a Chinese doctor and a garden of apricot trees. They followed the gift with this note: 
+> “The expression Xinglin Chunnuan (Spring Warmth in the Apricot Grove) originates from the story of Dong Feng, a renowned physician during the Three Kingdoms period in China. Instead of charging his patients, he asked them to plant apricot trees after recovery. Over time, the trees formed a large grove. He exchanged the apricots for grain to help the poor. Since then, the apricot grove has become a symbol of traditional Chinese medicine, medical ethics and compassionate care.” 
+
+I come from an island which is very hospitable to visitors so the fact that a visitor gives gifts in other cultures is something which surprises me every time and makes me feel quite humbled. I moved on with my day but the warmth and the image of the grove stayed with me. 
+
+A few days later, following a [STEP-UP Community Connect event](https://step-up.ac.uk/events/) at Imperial College London and spurred by a discussion on the value of community and communication during a panel on AI I took part in, a colleague from my university shared with me a chilling [blogpost by developer Francesco Schwarz](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/) on the extremely negatively impact the abuse of AI in his work context had on his mental health. 
+
+What made this high-profile front-end developer quit his job was a dystopian team culture and socio-technical context where human connection had dried out. With reference to mathematician [Terence Tao’s interview](https://www.youtube.com/watch?v=ClJYaHg8s2o) about OpenAI claiming to have solved the Navier-Stokes singularity proof, he talks about missing the joy of learning in the process of tinkering with technology. The abuse of agentic AI to get to products before taking the (collective) journey to get there killed the fun of learning for him and in fact the learning itself: "“We’ve learned almost nothing.” [...] All the fruit, no seeds"”. 
+
+In our small world and day to day operations as a research software engineering lab, can we propose a counterculture? What seeds are we planting, if any? What and whom do we care about? 
 
 ## KDL values 
 
-TO ADD
+The word 'values' often associates with 'traditional values' and somewhat crystalised conventions; it implies clinging to the past in ideological and conservative terms. I'm heartened that the team, acknowledging the challenges of the "AI condition" (as Anna Watkins Fisher referred to during the King’s panel on AI mentioned above), has embraced the moment to critically examine, refresh and set out the values they want to represent KDL as embodied in what it says, does and creates. These collective reflections on our values – a snapshot which will surely undergo changes – are capture below (extracted from KDL annual strategy refresh). 
 
 ## References 
 
