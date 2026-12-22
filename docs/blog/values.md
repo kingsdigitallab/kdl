@@ -46,6 +46,18 @@ In our small world and day to day operations as a research software engineering 
 
 The word 'values' often associates with 'traditional values' and somewhat crystalised conventions; it implies clinging to the past in ideological and conservative terms. I'm heartened that the team, acknowledging the challenges of the "AI condition" (as Anna Watkins Fisher referred to during the King’s panel on AI mentioned above), has embraced the moment to critically examine, refresh and set out the values they want to represent KDL as embodied in what it says, does and creates. These collective reflections on our values – a snapshot which will surely undergo changes – are capture below (extracted from KDL annual strategy refresh). 
 
+| What core value?      | How is it enacted? |
+| ----------- | ----------- |
+| Openness     | KDL preferentially adopts open-source technologies and reusable components where feasible. About 75% of its tech stack was open source following the most recent systematic analysis in 2023.<br>The lab actively seeks open alternatives to proprietary systems when these better align with its principles.<br>The [Solution Development Team] SDT team releases project source code through KDL GitHub repositories under open licences; gradual release of increments and project data are also favoured by the SDT team.        |
+| Transparency   | The lab openly shares code (by default under an MIT open license), APIs, project templates, and development as well as project management practices.<br>Internally, work is coordinated through regular cycles (weekly, bi-weekly and quarterly) of documented meetings, project-management processes, and daily stand-up updates visible to team members and project partners. Explicit costing and infrastructure planning occur during project design phases and budget updates are visible to partners at regular review meetings.          |
+| Care, Sustainability and Infrastructure thinking    | KDL care for projects, infrastructures, data, collaborators, and communities. KDL was originally set up in part to support legacy projects long after their funding ended and to maintain dozens of research resources through archiving and remediation programmes.<br>Technology choices are therefore evaluated for long-term maintainability and preservation. KDL prioritises reusable infrastructures over one-off project solutions.<br>For example, the lab initiates forward planning conversations with project partners about what digital products to sustain and what to sunset at pre-project stages (often funding application phase) and promotes archival and static-first approaches to ensure long-term access to selected digital outputs.<br>Long-term stewardship is enacted through the lab Archiving & Sustainability Programme, defined service-level agreements (SLAs) as applicable, infrastructure cycle review and renewals, migration strategies, and static-site conversion.         |
+| Paragraph   | Text        |
+| Paragraph   | Text        |
+| Paragraph   | Text        |
+| Paragraph   | Text        |
+| Paragraph   | Text        |
+| Paragraph   | Text        |
+
 While these do represent contributions from the whole team, I recognise that they are of course filtered by my interpretation. Any shortcomings in representing the collective sentiment are therefore   mine alone. 
 
 ## References 
