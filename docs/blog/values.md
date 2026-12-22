@@ -46,6 +46,12 @@ In our small world and day to day operations as a research software engineering 
 
 The word 'values' often associates with 'traditional values' and somewhat crystalised conventions; it implies clinging to the past in ideological and conservative terms. I'm heartened that the team, acknowledging the challenges of the "AI condition" (as Anna Watkins Fisher referred to during the King’s panel on AI mentioned above), has embraced the moment to critically examine, refresh and set out the values they want to represent KDL as embodied in what it says, does and creates. These collective reflections on our values – a snapshot which will surely undergo changes – are capture below (extracted from KDL annual strategy refresh). 
 
+While these do represent contributions from the whole team, I recognise that they are of course filtered by my interpretation. Any shortcomings in representing the collective sentiment are therefore   mine alone. 
+
 ## References 
 
-TO ADD
+Below are some of the public reference material used to start a draft of the value chart: 
+
+- Ciula, A., & Smithies, J. (2023). Sustainability and modelling at King’s Digital Lab: between tradition and innovation. In J. Nyhan, G. Rockwell, S. Sinclair, & A. Ortolja-Baird (Eds.), _On Making in the Digital Humanities: The scholarship of digital humanities development in honour of John Bradley_ (pp. 78-104). University College London Press. [https://doi.org/10.2307/j.ctv2wk727j.9](https://doi.org/10.2307/j.ctv2wk727j.9)
+- Ciula, A. (2022). [What does the role of Research Technology Professional mean to King’s Digital Lab?](https://kdl.kcl.ac.uk/blog/rtp-rse/) blogpost in 4 parts. 
+- Pawlicka-Deger, U., Ciula, A., & Monteiro Vieira, J. M. (2026). Critical Studies of Tech Stacks: What Can Technologies Tell Us About a Lab Culture? In A. Liu, U. Pawlicka-Deger, & J. Smithies (Eds.), _Critical Infrastructure Studies and Digital Humanities_ (pp. 122-139). (Debates in the Digital Humanities). University of Minnesota Press. [https://doi.org/10.5749/9781452974880](https://doi.org/10.5749/9781452974880)
