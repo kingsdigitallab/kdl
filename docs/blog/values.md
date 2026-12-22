@@ -16,7 +16,7 @@ feature:
 
 In June as every summer for a while now, KDL team had its away day which was followed up in September by some team sessions focused on AI. 
 
-Surprisingly (or not?) amongst several actions and ideas related to KDL uptake of and resistance to AI in our research and practices, what the whole team agreed on was that we needed to foreground our collective values – a sort of compass to guide us through time of change.  Building on existing documentation and collective reflections (public references below), and with help from Gen AI and suggestions by the team, I drafted a chart of values we feel represent us. This post comes out of that. 
+Surprisingly (or not?) amongst several actions and ideas related to KDL uptake of and resistance to AI in our research and practices, what the whole team agreed on was that we needed to foreground our collective values – a sort of compass to guide us through time of change.  Building on existing documentation and collective reflections (public references below), and with help from Gen AI and suggestions by the team, I drafted a chart of values we feel represent us in alignment with [College](https://www.kcl.ac.uk/about/strategy) and Faculty of Arts and Humanities strategies. This post comes out of that. 
 
 ## Inspirations
 
@@ -43,7 +43,7 @@ In our small world and day to day operations as a research software engineering 
 
 ## KDL values 
 
-The word 'values' often associates with 'traditional values' and somewhat crystalised conventions; it implies clinging to the past in ideological and conservative terms. I'm heartened that the team, acknowledging the challenges of the "AI condition" (as Anna Watkins Fisher referred to during the King’s panel on AI mentioned above), has embraced the moment to critically examine, refresh and set out the values they want to represent KDL as embodied in what it says, does and creates. These collective reflections on our values – a snapshot which will surely undergo changes – are capture below (extracted from KDL annual strategy refresh). 
+The word 'values' often associates with 'traditional values' and somewhat crystalised conventions; it implies clinging to the past in ideological and conservative terms. I'm heartened that the team, acknowledging the challenges of the "AI condition" (as Anna Watkins Fisher referred to during the King’s panel on AI mentioned above), has embraced the moment to critically examine, refresh and set out the values they want to represent KDL as embodied in what it says, does and creates. These collective reflections on our values – a snapshot which was socialised with the School of Arts leadership and will surely undergo changes – are captured below (extracted from KDL annual strategy refresh). 
 
 | What core value?      | How is it enacted? |
 | ----------- | ----------- |
