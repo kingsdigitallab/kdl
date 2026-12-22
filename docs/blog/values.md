@@ -7,10 +7,9 @@ authors:
     - Arianna Ciula
 date: 2026-12-22
 feature:
-    title: Part of automated analysis workflow on a scene from The Godfather (1972).
-    description: Sequence of frames from The Godfather (1972) showing the baptism
-        scene with numbered arrows highlighting key cinematic shots and transitions.
-    image: /assets/images/blog/sculpting-time-figure-1.png
+    title: Apricot Trees in Blossom by Vincent van Gogh (1888), from wikiart.org.
+    description: Oil painting of apricot grove with tree in blossom in the foreground.
+    image: /assets/images/blog/apricot-trees-in-blossom-1888.jpg
 ---
 
 ## Local context
